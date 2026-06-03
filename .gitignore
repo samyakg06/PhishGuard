@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+dashboard/node_modules/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDE Folders
+.vscode/
+
+# Database 
+phishguard.db
